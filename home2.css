@@ -1,0 +1,246 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Big Offer Store</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background: linear-gradient(to right,#e0f7fa,#fff);
+}
+
+/* NAVBAR */
+.navbar{
+    background:#131921;
+    padding:15px 40px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    color:white;
+}
+
+.logo img{
+    width:100px;
+}
+
+.search-box{
+    flex:1;
+    margin:0 30px;
+    display:flex;
+}
+
+.search-box input{
+    flex:1;
+    padding:10px;
+    border:none;
+    outline:none;
+}
+
+.search-box button{
+    padding:10px 20px;
+    background:#febd69;
+    border:none;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+.cart{
+    font-size:18px;
+    cursor:pointer;
+}
+
+.cart span{
+    background:red;
+    padding:3px 8px;
+    border-radius:50%;
+    margin-left:5px;
+}
+
+/* Banner */
+.banner{
+    background:url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e') center/cover no-repeat;
+    height:300px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:white;
+    text-align:center;
+}
+
+.banner h1{
+    background:rgba(0,0,0,0.6);
+    padding:20px 40px;
+    font-size:45px;
+    border-radius:10px;
+}
+
+/* Products */
+.container{
+    padding:40px;
+}
+
+.row{
+    display:grid;
+    grid-template-columns:repeat(5,1fr);
+    gap:20px;
+    margin-bottom:40px;
+}
+
+.card{
+    background:white;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+    overflow:hidden;
+    transition:0.3s;
+    text-align:center;
+    padding-bottom:15px;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+}
+
+.card p{
+    padding:10px;
+    font-weight:bold;
+}
+
+.card button{
+    padding:8px 15px;
+    background:#ff9900;
+    border:none;
+    cursor:pointer;
+    font-weight:bold;
+    border-radius:5px;
+}
+
+.card button:hover{
+    background:#e68a00;
+}
+
+@media(max-width:1000px){
+    .row{
+        grid-template-columns:repeat(3,1fr);
+    }
+}
+
+@media(max-width:600px){
+    .row{
+        grid-template-columns:repeat(2,1fr);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+    <div class="logo">
+        <img src="https://pngimg.com/uploads/amazon/amazon_PNG11.png">
+    </div>
+
+    <div class="search-box">
+        <input type="text" id="search" placeholder="Search products...">
+        <button onclick="searchProduct()">Search</button>
+    </div>
+
+    <div class="cart">
+        🛒 Cart <span id="cart-count">0</span>
+    </div>
+</div>
+
+<!-- Banner -->
+<div class="banner">
+    <h1> 50% BIG OFFER SALE 🛒</h1>
+</div>
+
+<div class="container">
+
+<!-- ROW 1 -->
+<div class="row">
+<div class="card"><img src="hero_endframe__e4ls9pihykya_xlarge.jpg"><p>Macbook</p><button onclick="addToCart()">Add to Cart</button></div>
+<div class="card"><img src="images (5).jpg"><p>Headphone</p><button onclick="addToCart()">Add to Cart</button></div>
+<div class="card"><img src="images (6).jpg"><p>Falcon Locket</p><button onclick="addToCart()">Add to Cart</button></div>
+<div class="card"><img src="Top 10 Leather Jacket Brands for Men in India Style Yourself This Winters.jpg"><p>Jacket</p><button onclick="addToCart()">Add to Cart</button></div>
+<div class="card"><img src="playstation-5-77d37a0.jpg"><p>PS5</p><button onclick="addToCart()">Add to Cart</button></div>
+</div>
+
+<!-- ROW 2 -->
+<div class="row">
+<div class="card"><img src="collar-t-shirt.jpg"><p>Emirates T-Shirt</p><button onclick="addToCart()">Add to Cart</button></div>
+<div class="card"><img src="Black-Orchid-by-Tom-Ford-Best-Luxury-Perfumes-for-Women.jpg"><p>Black Orchid</p><button onclick="addToCart()">Add to Cart</button></div>
+<div class="card"><img src="Induction-B-3.jpg"><p>Induction</p><button onclick="addToCart()">Add to Cart</button></div>
+<div class="card"><img src="517CEyCXIHL._AC_UF1000,1000_QL80_.jpg"><p>Camera</p><button onclick="addToCart()">Add to Cart</button></div>
+<div class="card"><img src="Redragon-M913-Impact-Elite-Wired-and-Wireless-Gaming-Mouse-Black-1-e1722667722926.jpg"><p>Gaming Mouse</p><button onclick="addToCart()">Add to Cart</button></div>
+</div>
+
+<!-- ROW 3 -->
+<div class="row">
+<div class="card"><img src="71f+UBXh2vL._AC_UF1000,1000_QL80_.jpg"><p>Whey Protein</p><button onclick="addToCart()">Add to Cart</button></div>
+<div class="card"><img src="blue-star-air-conditioners-09-07-2020-018-184545201-gkb7laob (1).avif"><p>Air Conditioner</p><button onclick="addToCart()">Add to Cart</button></div>
+<div class="card"><img src="8903287033735-executive-plus-zbg.avif"><p>Washing Machine</p><button onclick="addToCart()">Add to Cart</button></div>
+<div class="card"><img src="43ps850g_1__1.webp"><p>Television</p><button onclick="addToCart()">Add to Cart</button></div>
+<div class="card"><img src="download (1).jpg"><p>Refrigerator</p><button onclick="addToCart()">Add to Cart</button></div>
+</div>
+
+<!-- ROW 4 -->
+<div class="row">
+<div class="card"><img src="download (3).jpg"><p>iphone 17promax</p><button onclick="addToCart()">Add to Cart</button></div>
+<div class="card"><img src="jacobandcocom_974396348 (2).jpg"><p>Buggati Watch</p><button onclick="addToCart()">Add to Cart</button></div>
+<div class="card"><img src="4b202f4d-4637-4f47-91e5-466bd6cbe6fb1702560209628RuoshCasualBoots1.jpg"><p>Boots</p><button onclick="addToCart()">Add to Cart</button></div>
+<div class="card"><img src="download (4).jpg"><p>Backpack</p><button onclick="addToCart()">Add to Cart</button></div>
+<div class="card"><img src="-473Wx593H-465601331-black-MODEL.avif"><p>Sunglasses</p><button onclick="addToCart()">Add to Cart</button></div>
+</div>
+
+<!-- ROW 5 -->
+<div class="row">
+<div class="card"><img src="download (5).jpg"><p>Keyboard</p><button onclick="addToCart()">Add to Cart</button></div>
+<div class="card"><img src="download (7).jpg"><p>Tablet</p><button onclick="addToCart()">Add to Cart</button></div>
+<div class="card"><img src="download (6).jpg"><p>Printer</p><button onclick="addToCart()">Add to Cart</button></div>
+<div class="card"><img src="713TUYjagQL._AC_UF1000,1000_QL80_.jpg"><p>Speaker</p><button onclick="addToCart()">Add to Cart</button></div>
+<div class="card"><img src="download (8).jpg"><p>Gaming Chair</p><button onclick="addToCart()">Add to Cart</button></div>
+</div>
+
+</div>
+
+<script>
+let count = 0;
+
+function addToCart(){
+    count++;
+    document.getElementById("cart-count").innerText = count;
+}
+
+function searchProduct(){
+    let input = document.getElementById("search").value.toLowerCase();
+    let cards = document.querySelectorAll(".card");
+
+    cards.forEach(card => {
+        let text = card.querySelector("p").innerText.toLowerCase();
+        if(text.includes(input)){
+            card.style.display = "block";
+        } else {
+            card.style.display = "none";
+        }
+    });
+}
+</script>
+
+</body>
+</html>
